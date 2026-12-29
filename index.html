@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Framecraft Studio — סרטון תדמית קולנועי לעסק שלך, החל מ-₪490</title>
-<meta name="description" content="סרטוני תדמית קולנועיים לעסקים — נבנים בקוד, מוזיקה מקורית שמולחנת צליל-צליל, גרסאות לכל הרשתות. מחיר השקה ללקוחות הראשונים.">
-<meta property="og:title" content="Framecraft Studio — סרטון שמוכר בשבילך">
-<meta property="og:description" content="סרטוני תדמית קולנועיים שנבנים בקוד. מוזיקה מקורית. גרסאות לכל הרשתות. החל מ-₪490.">
+<title>Framecraft Studio | סרטון אנימציה לעסק שלכם, החל מ-₪490</title>
+<meta name="description" content="סרטוני אנימציה של 20 עד 25 שניות לעסקים, עם השם, הצבעים והמוצרים שלכם. צופים בסרטון המוגמר לפני שמשלמים. החל מ-₪490.">
+<meta property="og:title" content="Framecraft Studio | סרטון אנימציה לעסק שלכם">
+<meta property="og:description" content="20 עד 25 שניות עם השם, הצבעים והמוצרים שלכם. צופים בסרטון המוגמר לפני שמשלמים. החל מ-₪490.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://framecraftmotion.github.io/">
 <meta property="og:image" content="https://framecraftmotion.github.io/poster_swirl.jpg">
@@ -69,7 +69,6 @@
     html { scroll-behavior: auto; }
     body::after { animation: none; opacity: 0.03; }
     .kr, .rv { animation: none !important; opacity: 1 !important; transform: none !important; filter: none !important; transition: none !important; }
-    .scrollcue::after { animation: none; }
   }
 
   /* ---------- accessibility: skip link + focus ---------- */
@@ -90,27 +89,24 @@
   .langbtn:hover { color: var(--ink); border-color: rgba(234,230,220,0.5); }
 
   /* ---------- hero ---------- */
-  .hero { position: relative; min-height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; overflow: hidden; }
-  .hero video.bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.58; filter: saturate(0.95); }
-  .hero .veil { position: absolute; inset: 0; background: radial-gradient(ellipse at center, rgba(10,10,15,0.18) 0%, rgba(10,10,15,0.8) 78%), linear-gradient(rgba(10,10,15,0.3), rgba(10,10,15,0.94) 92%); }
-  .hero .content { position: relative; z-index: 2; padding: 0 22px; max-width: 1200px; }
-  .hero .kicker { font-family: 'Cinzel', serif; font-size: clamp(11px, 1.4vw, 14px); letter-spacing: 0.5em; color: var(--amber); text-transform: uppercase; direction: ltr; }
-  .hero h1 { font-size: clamp(42px, 8vw, 106px); font-weight: 800; line-height: 1.08; letter-spacing: -0.01em; margin-top: 26px; }
-  html[dir="ltr"] .hero h1 { font-size: clamp(38px, 7vw, 92px); }
+  .hero { position: relative; min-height: 100vh; min-height: 100svh; display: flex; align-items: center; justify-content: center; overflow: hidden; padding: 120px 4vw 70px; background: radial-gradient(60% 55% at 50% 40%, rgba(216,162,74,0.10), transparent 70%); }
+  .hero .grid { width: 100%; max-width: 1280px; display: grid; grid-template-columns: 0.92fr 1.08fr; grid-template-areas: "text reel" "act reel"; column-gap: 60px; row-gap: 34px; align-items: center; }
+  .hero .content { grid-area: text; align-self: end; }
+  .hero .act { grid-area: act; align-self: start; }
+  .hero .reel { grid-area: reel; border-radius: 18px; overflow: hidden; border: 1px solid rgba(234,230,220,0.14); box-shadow: 0 40px 90px -30px rgba(0,0,0,0.9); background: #000; }
+  .hero .reel video { width: 100%; display: block; aspect-ratio: 16/9; }
+  .hero h1 { font-size: clamp(40px, 5.4vw, 78px); font-weight: 800; line-height: 1.1; letter-spacing: -0.01em; }
+  html[dir="ltr"] .hero h1 { font-size: clamp(34px, 4.3vw, 60px); }
   .hero h1 .amber { color: var(--amber); }
-  .hero h1 .thin { font-weight: 300; }
-  .hero .sub { margin-top: 28px; font-size: clamp(16px, 1.9vw, 20px); color: #c9c4b7; font-weight: 300; max-width: 640px; margin-left: auto; margin-right: auto; line-height: 1.75; }
-  .hero .pricehint { margin-top: 18px; font-size: 15px; color: var(--amber); font-weight: 500; letter-spacing: 0.02em; }
-  .hero .cta-row { margin-top: 44px; display: flex; gap: 18px; justify-content: center; flex-wrap: wrap; }
+  .hero .sub { margin-top: 24px; font-size: clamp(16.5px, 1.6vw, 20px); color: #d5d0c3; font-weight: 400; max-width: 520px; line-height: 1.7; }
+  .hero .pricehint { margin-top: 20px; font-size: 15px; color: var(--amber); font-weight: 500; }
+  .hero .cta-row { display: flex; gap: 16px; flex-wrap: wrap; }
   .btn { padding: 15px 38px; border-radius: 999px; font-size: 16px; font-weight: 600; text-decoration: none; transition: transform 0.35s cubic-bezier(0.16,1,0.3,1), box-shadow 0.35s; font-family: inherit; cursor: pointer; border: none; background: none; display: inline-block; }
   .btn:hover { transform: translateY(-3px); }
   .btn-solid { background: var(--amber); color: #14100a; box-shadow: 0 10px 34px -8px rgba(216,162,74,0.5); }
   .btn-solid:hover { box-shadow: 0 18px 44px -8px rgba(216,162,74,0.65); }
   .btn-ghost { border: 1px solid rgba(234,230,220,0.25); color: var(--ink); }
   .btn-ghost:hover { border-color: rgba(234,230,220,0.6); }
-  .scrollcue { position: absolute; bottom: 34px; left: 50%; transform: translateX(-50%); z-index: 2; color: var(--dim); font-size: 10.5px; letter-spacing: 0.34em; text-transform: uppercase; font-family: 'Poppins', sans-serif; direction: ltr; }
-  .scrollcue::after { content: ''; display: block; width: 1px; height: 44px; background: linear-gradient(var(--dim), transparent); margin: 12px auto 0; animation: cue 2.2s ease-in-out infinite; }
-  @keyframes cue { 0%,100% { transform: scaleY(0.4); opacity: 0.4; } 50% { transform: scaleY(1); opacity: 1; } }
 
   /* ---------- sections ---------- */
   main { display: block; }
@@ -205,7 +201,16 @@
   .chooser .addr { margin-top: 22px; text-align: center; font-family: 'Poppins', sans-serif; font-size: 13.5px; color: var(--dim); direction: ltr; }
   .chooser .copied { color: var(--amber); }
 
+  @media (max-width: 900px) {
+    .hero { padding: 96px 5vw 48px; align-items: flex-start; min-height: 0; }
+    .hero .grid { grid-template-columns: 1fr; grid-template-areas: "text" "reel" "act"; row-gap: 24px; text-align: center; }
+    .hero .sub { margin: 16px auto 0; }
+    .hero .cta-row { justify-content: center; }
+  }
+
   @media (max-width: 640px) {
+    .wordmark { font-size: 11px; letter-spacing: 0.22em; white-space: nowrap; }
+    nav > div:last-child { display: flex; align-items: center; white-space: nowrap; }
     nav { padding: 18px 5vw; }
     .navlink { margin-inline-start: 16px; font-size: 13px; }
     .navlink.hide-m { display: none; }
@@ -213,7 +218,6 @@
     section { padding: 72px 5vw; }
     .piece .meta { padding: 22px; }
     .tier .pitch { min-height: 0; }
-    .hero h1 { font-size: clamp(38px, 11vw, 60px); }
     .btn { padding: 14px 30px; font-size: 15px; }
   }
 </style>
@@ -236,66 +240,69 @@
 
 <main>
 <header class="hero">
-  <video class="bg" autoplay muted loop playsinline controlsList="nodownload" disablepictureinpicture oncontextmenu="return false" poster="hero_poster.jpg?v=9" src="Framecraft_Showreel.mp4?v=13" aria-hidden="true" tabindex="-1"></video>
-  <div class="veil" aria-hidden="true"></div>
-  <div class="content">
-    <div class="kicker kr">Framecraft Studio</div>
-    <h1 class="kr d1" data-he="סרטון שמוכר<br><span class='amber'>בשבילך.</span>" data-en="Videos that sell<br><span class='amber'>for you.</span>">סרטון שמוכר<br><span class="amber">בשבילך.</span></h1>
-    <p class="sub kr d2" data-he="סרטוני תדמית קולנועיים לעסקים אמיתיים — נבנים בקוד פריים אחר פריים, עם מוזיקה מקורית שמולחנת במיוחד לסרטון שלך. בלי צילומים, בלי תבניות, בלי מלאי." data-en="Cinema-grade videos for real businesses — built in code frame by frame, with an original score composed just for your film. No shooting days, no templates, no stock.">סרטוני תדמית קולנועיים לעסקים אמיתיים — נבנים בקוד פריים אחר פריים, עם מוזיקה מקורית שמולחנת במיוחד לסרטון שלך. בלי צילומים, בלי תבניות, בלי מלאי.</p>
-    <p class="pricehint kr d3" data-he="מחיר השקה ללקוחות הראשונים — החל מ-₪490" data-en="Launch pricing for our first clients — from ₪490">מחיר השקה ללקוחות הראשונים — החל מ-₪490</p>
-    <div class="cta-row kr d4">
-      <a class="btn btn-solid" href="#work" data-he="צפו בעבודות" data-en="Watch the work">צפו בעבודות</a>
-      <a class="btn btn-ghost" href="#pricing" data-he="כמה זה עולה" data-en="See pricing">כמה זה עולה</a>
+  <div class="grid">
+    <div class="content">
+      <h1 class="kr d1" data-he="סרטון אנימציה<br><span class='amber'>לעסק שלכם.</span>" data-en="An animated video<br><span class='amber'>for your business.</span>">סרטון אנימציה<br><span class="amber">לעסק שלכם.</span></h1>
+      <p class="sub kr d2" data-he="20 עד 25 שניות, עם השם, הצבעים והמוצרים שלכם. אתם צופים בסרטון המוגמר, ורק אז מחליטים אם לשלם." data-en="20 to 25 seconds, with your name, colours and products. You watch the finished film, then decide whether to pay.">20 עד 25 שניות, עם השם, הצבעים והמוצרים שלכם. אתם צופים בסרטון המוגמר, ורק אז מחליטים אם לשלם.</p>
+    </div>
+    <div class="reel kr d2">
+      <video autoplay muted loop playsinline controls controlsList="nodownload" disablepictureinpicture oncontextmenu="return false" poster="hero_poster.jpg?v=20" src="Framecraft_Showreel.mp4?v=20" data-he-aria="קטעים משלושת סרטוני ההדגמה" data-en-aria="Clips from the three demo films" aria-label="קטעים משלושת סרטוני ההדגמה"></video>
+    </div>
+    <div class="act kr d3">
+      <div class="cta-row">
+        <a class="btn btn-solid" href="#contact" data-contact data-he="לקבל רעיון לסרטון" data-en="Get a video idea">לקבל רעיון לסרטון</a>
+        <a class="btn btn-ghost" href="#work" data-he="לצפות בהדגמות" data-en="Watch the demos">לצפות בהדגמות</a>
+      </div>
+      <p class="pricehint" data-he="מחיר השקה ללקוחות הראשונים: החל מ-₪490" data-en="Launch price for our first clients: from ₪490">מחיר השקה ללקוחות הראשונים: החל מ-₪490</p>
     </div>
   </div>
-  <div class="scrollcue" aria-hidden="true">scroll</div>
 </header>
 
 <section id="work" aria-labelledby="workh">
   <div class="sechead rv">
     <div class="num" aria-hidden="true">01 — WORK</div>
-    <h2 id="workh" data-he="כל סרטון נכתב, עוצב והולחן מאפס." data-en="Every film written, designed and scored from scratch.">כל סרטון נכתב, עוצב והולחן מאפס.</h2>
-    <p data-he="הסרטונים למטה הם עבודות הדגמה למותגים בדיוניים — כדי שתראו בדיוק מה העסק האמיתי שלכם יקבל. כל אחד נבנה בקוד, פריים אחר פריים, עם פסקול שהולחן צליל אחר צליל." data-en="The films below are spec pieces for fictional brands — so you can see exactly what your real business would get. Each one built in code, frame by frame, with a score composed note by note.">הסרטונים למטה הם עבודות הדגמה למותגים בדיוניים — כדי שתראו בדיוק מה העסק האמיתי שלכם יקבל. כל אחד נבנה בקוד, פריים אחר פריים, עם פסקול שהולחן צליל אחר צליל.</p>
+    <h2 id="workh" data-he="שלושה סרטוני הדגמה." data-en="Three demo films.">שלושה סרטוני הדגמה.</h2>
+    <p data-he="המותגים כאן בדיוניים, כדי שיהיה קל לדמיין במקומם את שלכם. כל סרטון נכתב, עוצב ונבנה בקוד מאפס, עם מוזיקה ואפקטים ברישיון מסחרי שמתוזמנים לתנועה." data-en="The brands here are fictional, so it is easy to picture yours instead. Each film was written, designed and built in code from scratch, with commercially licensed music and effects timed to the motion.">המותגים כאן בדיוניים, כדי שיהיה קל לדמיין במקומם את שלכם. כל סרטון נכתב, עוצב ונבנה בקוד מאפס, עם מוזיקה ואפקטים ברישיון מסחרי שמתוזמנים לתנועה.</p>
   </div>
   <div class="work">
     <div class="piece rv">
-      <video controls controlsList="nodownload" disablepictureinpicture oncontextmenu="return false" preload="metadata" playsinline src="Swirl_v1_FINAL_preview.mp4?v=12" poster="poster_swirl.jpg?v=9" data-he-aria="סרטון הדגמה: גלידריית swirl — גביע גלידה נבנה כדור אחר כדור בפיזיקה שובבה" data-en-aria="Spec film: swirl gelato — an ice cream cone assembles scoop by scoop with playful physics" aria-label="סרטון הדגמה: גלידריית swirl — גביע גלידה נבנה כדור אחר כדור בפיזיקה שובבה"></video>
+      <video controls controlsList="nodownload" disablepictureinpicture oncontextmenu="return false" preload="metadata" playsinline src="Swirl_v1_FINAL_preview.mp4?v=20" poster="poster_swirl.jpg?v=20" data-he-aria="סרטון הדגמה: גלידריית swirl — גביע גלידה נבנה כדור אחר כדור בפיזיקה שובבה" data-en-aria="Spec film: swirl gelato — an ice cream cone assembles scoop by scoop with playful physics" aria-label="סרטון הדגמה: גלידריית swirl — גביע גלידה נבנה כדור אחר כדור בפיזיקה שובבה"></video>
       <div class="meta"><span class="t lat">swirl<small data-he="גלידריה בוטיק" data-en="artisan gelato">גלידריה בוטיק</small></span><span class="d" data-he="פיזיקה שובבה · סקווש-אנד-סטרץ׳ · הדובדבן שבכותרת" data-en="playful physics · squash-and-stretch · the cherry on top">פיזיקה שובבה · סקווש-אנד-סטרץ׳ · הדובדבן שבכותרת</span></div>
     </div>
     <div class="piece rv">
-      <video controls controlsList="nodownload" disablepictureinpicture oncontextmenu="return false" preload="metadata" playsinline src="Woodle_v1_FINAL_preview.mp4?v=12" poster="poster_woodle.jpg?v=9" data-he-aria="סרטון הדגמה: woodle — צעצועי עץ באור חם עם פסקול מרימבה" data-en-aria="Spec film: woodle — wooden toys in warm light with a marimba score" aria-label="סרטון הדגמה: woodle — צעצועי עץ באור חם עם פסקול מרימבה"></video>
-      <div class="meta"><span class="t lat">woodle<small data-he="צעצועי עץ בוטיק" data-en="boutique wooden toys">צעצועי עץ בוטיק</small></span><span class="d" data-he="אור חם · תחושת עבודת-יד · פסקול מרימבה" data-en="warm light · handcrafted feel · marimba score">אור חם · תחושת עבודת-יד · פסקול מרימבה</span></div>
+      <video controls controlsList="nodownload" disablepictureinpicture oncontextmenu="return false" preload="metadata" playsinline src="Woodle_v1_FINAL_preview.mp4?v=20" poster="poster_woodle.jpg?v=20" data-he-aria="סרטון הדגמה: woodle — צעצועי עץ באור חם" data-en-aria="Spec film: woodle — wooden toys in warm light" aria-label="סרטון הדגמה: woodle — צעצועי עץ באור חם"></video>
+      <div class="meta"><span class="t lat">woodle<small data-he="צעצועי עץ בוטיק" data-en="boutique wooden toys">צעצועי עץ בוטיק</small></span><span class="d" data-he="אור חם · תחושת עבודת יד · צבעי קשת" data-en="warm light · handcrafted feel · rainbow colours">אור חם · תחושת עבודת יד · צבעי קשת</span></div>
     </div>
     <div class="piece rv">
-      <video controls controlsList="nodownload" disablepictureinpicture oncontextmenu="return false" preload="metadata" playsinline src="Midnight_v1_FINAL_preview.mp4?v=12" poster="poster_midnight.jpg?v=9" data-he-aria="סרטון הדגמה: the midnight key — חדר בריחה מיסתורי באור נרות" data-en-aria="Spec film: the midnight key — a candlelit escape-room mystery" aria-label="סרטון הדגמה: the midnight key — חדר בריחה מיסתורי באור נרות"></video>
-      <div class="meta"><span class="t lat">the midnight key<small data-he="חדרי בריחה" data-en="escape rooms">חדרי בריחה</small></span><span class="d" data-he="מיסתורין קולנועי · אור נרות · פסקול פעימות-לב" data-en="cinematic mystery · candlelit · heartbeat score">מיסתורין קולנועי · אור נרות · פסקול פעימות-לב</span></div>
+      <video controls controlsList="nodownload" disablepictureinpicture oncontextmenu="return false" preload="metadata" playsinline src="Midnight_v1_FINAL_preview.mp4?v=20" poster="poster_midnight.jpg?v=20" data-he-aria="סרטון הדגמה: the midnight key — חדר בריחה מיסתורי באור נרות" data-en-aria="Spec film: the midnight key — a candlelit escape-room mystery" aria-label="סרטון הדגמה: the midnight key — חדר בריחה מיסתורי באור נרות"></video>
+      <div class="meta"><span class="t lat">the midnight key<small data-he="חדרי בריחה" data-en="escape rooms">חדרי בריחה</small></span><span class="d" data-he="מתח · מנעול שנפתח · ספירה לאחור" data-en="suspense · an opening lock · a countdown">מתח · מנעול שנפתח · ספירה לאחור</span></div>
     </div>
   </div>
-  <p class="worknote rv" data-he="שימו לב לסוף של כל סרטון — <b>זה בדיוק מה שאנחנו עושים גם לעסקים אמיתיים.</b>" data-en="Watch the ending of each film — <b>that's exactly what we do for real businesses too.</b>">שימו לב לסוף של כל סרטון — <b>זה בדיוק מה שאנחנו עושים גם לעסקים אמיתיים.</b></p>
+  <p class="worknote rv" data-he="בסרטון שלכם יופיעו <b>השם, הצבעים והמוצרים שלכם.</b>" data-en="Your film will carry <b>your name, your colours and your products.</b>">בסרטון שלכם יופיעו <b>השם, הצבעים והמוצרים שלכם.</b></p>
 </section>
 
 <section id="pricing" aria-labelledby="priceh">
   <div class="sechead rv">
     <div class="num" aria-hidden="true">02 — PRICING</div>
-    <h2 id="priceh" data-he="מחירון השקה. פשוט, בכתב, בלי הפתעות." data-en="Launch pricing. Simple, in writing, no surprises.">מחירון השקה. פשוט, בכתב, בלי הפתעות.</h2>
-    <p data-he="אלה מחירי ההשקה ללקוחות הראשונים של הסטודיו — בהמשך הם עולים. מה שאתם רואים זה מה שתשלמו, כולל הכול." data-en="These are launch prices for the studio's first clients — they go up later. What you see is what you pay, everything included.">אלה מחירי ההשקה ללקוחות הראשונים של הסטודיו — בהמשך הם עולים. מה שאתם רואים זה מה שתשלמו, כולל הכול.</p>
+    <h2 id="priceh" data-he="מחירון השקה." data-en="Launch pricing.">מחירון השקה.</h2>
+    <p data-he="אלה המחירים ללקוחות הראשונים של הסטודיו, והם הסכום הסופי. משלמים אחרי שצפיתם בסרטון המוגמר ואישרתם אותו." data-en="These are the prices for the studio's first clients, and they are final. You pay after you have watched and approved the finished film.">אלה המחירים ללקוחות הראשונים של הסטודיו, והם הסכום הסופי. משלמים אחרי שצפיתם בסרטון המוגמר ואישרתם אותו.</p>
   </div>
   <div class="tiers rv">
     <div class="tier">
       <h3 data-he="סרטון" data-en="The Film">סרטון</h3>
       <div class="price">₪490<small data-he="חד-פעמי" data-en="one-time">חד-פעמי</small></div>
-      <p class="pitch" data-he="סרטון התדמית שלכם — קולנועי, מקורי, מוכן להעלאה לכל מקום." data-en="Your launch film — cinematic, original, ready to upload anywhere.">סרטון התדמית שלכם — קולנועי, מקורי, מוכן להעלאה לכל מקום.</p>
+      <p class="pitch" data-he="סרטון אנימציה מקורי לעסק שלכם, מוכן להעלאה." data-en="An original animated film for your business, ready to upload.">סרטון אנימציה מקורי לעסק שלכם, מוכן להעלאה.</p>
       <ul>
         <li data-he="סרטון השקה של 20–25 שניות" data-en="20–25 second launch film">סרטון השקה של 20–25 שניות</li>
         <li data-he="רזולוציית Full HD, פורמט רוחב (16:9)" data-en="Full HD, landscape format (16:9)">רזולוציית Full HD, פורמט רוחב (16:9)</li>
-        <li data-he="פסקול מקורי שמולחן לסרטון שלכם" data-en="Original score composed for your film">פסקול מקורי שמולחן לסרטון שלכם</li>
+        <li data-he="מוזיקה ואפקטים ברישיון מסחרי, מתוזמנים לתנועה" data-en="Commercially licensed music and effects, timed to the motion">מוזיקה ואפקטים ברישיון מסחרי, מתוזמנים לתנועה</li>
         <li data-he="סבב תיקונים אחד מלא" data-en="One full revision round">סבב תיקונים אחד מלא</li>
-        <li data-he="זכויות שימוש מלאות — לצמיתות, בכל מקום" data-en="Full usage rights — forever, anywhere">זכויות שימוש מלאות — לצמיתות, בכל מקום</li>
+        <li data-he="שימוש קבוע בכל פלטפורמה, כולל פרסום ממומן" data-en="Permanent use on every platform, paid ads included">שימוש קבוע בכל פלטפורמה, כולל פרסום ממומן</li>
       </ul>
       <div class="go"><button class="btn btn-ghost" data-contact data-tier="₪490" data-he="לבחור" data-en="Choose">לבחור</button></div>
     </div>
     <div class="tier hot">
-      <div class="badge" data-he="הכי משתלם" data-en="Most popular">הכי משתלם</div>
+      <div class="badge" data-he="הכי משתלם" data-en="Best value">הכי משתלם</div>
       <h3 data-he="סרטון + רשתות" data-en="Film + Social">סרטון + רשתות</h3>
       <div class="price">₪790<small data-he="חד-פעמי" data-en="one-time">חד-פעמי</small></div>
       <p class="pitch" data-he="הסרטון בכל הפורמטים שהרשתות דורשות — מוכן לאינסטגרם, וואטסאפ וטיקטוק מהיום הראשון." data-en="Your film in every format the networks demand — ready for Instagram, WhatsApp and TikTok from day one.">הסרטון בכל הפורמטים שהרשתות דורשות — מוכן לאינסטגרם, וואטסאפ וטיקטוק מהיום הראשון.</p>
@@ -322,34 +329,34 @@
       <div class="go"><button class="btn btn-ghost" data-contact data-tier="₪1,290" data-he="לבחור" data-en="Choose">לבחור</button></div>
     </div>
   </div>
-  <p class="pricenote rv" data-he="לשם השוואה: סרטון תדמית מצולם בישראל מתחיל ב-₪5,000–9,000 — כי הוא דורש יום צילום, צוות וציוד. אצלנו הכול נבנה בקוד, <b>ולכן המחיר הוא על היצירה בלבד.</b>" data-en="For comparison: a filmed promo in Israel starts at ₪5,000–9,000 — because it needs a shooting day, a crew and gear. Ours is built entirely in code, <b>so you pay for the craft alone.</b>">לשם השוואה: סרטון תדמית מצולם בישראל מתחיל ב-₪5,000–9,000 — כי הוא דורש יום צילום, צוות וציוד. אצלנו הכול נבנה בקוד, <b>ולכן המחיר הוא על היצירה בלבד.</b></p>
+  <p class="pricenote rv" data-he="לשם השוואה: סטודיואים בישראל מפרסמים מחירים של כ-₪800 עד ₪4,000 לפני מע״מ לסרטון אנימציה פשוט של 30 שניות, בדרך כלל כולל קריינות. הסרטונים שלנו קצרים יותר ובלי קריינות, <b>ולכן גם המחיר נמוך יותר.</b>" data-en="For comparison: studios in Israel publish prices of roughly ₪800 to ₪4,000 before VAT for a simple 30-second animated video, usually with a voice-over. Our films are shorter and have no voice-over, <b>so they cost less.</b>">לשם השוואה: סטודיואים בישראל מפרסמים מחירים של כ-₪800 עד ₪4,000 לפני מע״מ לסרטון אנימציה פשוט של 30 שניות, בדרך כלל כולל קריינות. הסרטונים שלנו קצרים יותר ובלי קריינות, <b>ולכן גם המחיר נמוך יותר.</b></p>
 </section>
 
 <section id="how" aria-labelledby="howh">
   <div class="sechead rv">
     <div class="num" aria-hidden="true">03 — PROCESS</div>
-    <h2 id="howh" data-he="איך זה עובד? ארבעה צעדים, אפס בירוקרטיה." data-en="How it works: four steps, zero bureaucracy.">איך זה עובד? ארבעה צעדים, אפס בירוקרטיה.</h2>
+    <h2 id="howh" data-he="איך זה עובד." data-en="How it works.">איך זה עובד.</h2>
   </div>
   <div class="steps rv">
     <div class="step">
       <div class="n" aria-hidden="true">1</div>
       <h3 data-he="אתם מספרים" data-en="You tell us">אתם מספרים</h3>
-      <p data-he="שלושה משפטים במייל: מה העסק עושה, למי, ומה הכי חשוב לכם שיצא. אם יש לוגו — מצרפים. זהו." data-en="Three sentences by email: what the business does, for whom, and what matters most. A logo if you have one. That's it.">שלושה משפטים במייל: מה העסק עושה, למי, ומה הכי חשוב לכם שיצא. אם יש לוגו — מצרפים. זהו.</p>
+      <p data-he="שלושה משפטים במייל: מה העסק עושה, למי, ומה הכי חשוב לכם שיראו. אם יש לוגו, מצרפים אותו." data-en="Three sentences by email: what the business does, for whom, and what matters most. Attach a logo if you have one.">שלושה משפטים במייל: מה העסק עושה, למי, ומה הכי חשוב לכם שיראו. אם יש לוגו, מצרפים אותו.</p>
     </div>
     <div class="step">
       <div class="n" aria-hidden="true">2</div>
       <h3 data-he="אנחנו מציעים כיוון" data-en="We propose a direction">אנחנו מציעים כיוון</h3>
-      <p data-he="תוך יומיים-שלושה תקבלו תיאור של הקונספט ותמונת סגנון. מאשרים? מתחילים. לא מתאים? לא משלמים כלום." data-en="Within two-three days you get the concept and a style frame. Love it? we start. Not for you? you pay nothing.">תוך יומיים-שלושה תקבלו תיאור של הקונספט ותמונת סגנון. מאשרים? מתחילים. לא מתאים? לא משלמים כלום.</p>
+      <p data-he="תוך יומיים-שלושה תקבלו תיאור של הרעיון ותמונת סגנון לאישור. השלב הזה בלי תשלום." data-en="Within two to three days you get the idea in writing and a style frame to approve. This step costs nothing.">תוך יומיים-שלושה תקבלו תיאור של הרעיון ותמונת סגנון לאישור. השלב הזה בלי תשלום.</p>
     </div>
     <div class="step">
       <div class="n" aria-hidden="true">3</div>
       <h3 data-he="אנחנו בונים" data-en="We build">אנחנו בונים</h3>
-      <p data-he="הסרטון נבנה בקוד, והפסקול מולחן במיוחד עבורו — צליל אחר צליל, על פרצי הזמן המדויקים של התנועה." data-en="The film is built in code and the score composed specifically for it — note by note, locked to the exact timing of the motion.">הסרטון נבנה בקוד, והפסקול מולחן במיוחד עבורו — צליל אחר צליל, על פרצי הזמן המדויקים של התנועה.</p>
+      <p data-he="הסרטון נבנה בקוד, והמוזיקה והאפקטים מתוזמנים לרגעים המדויקים של התנועה." data-en="The film is built in code, with the music and effects timed to the exact moments of the motion.">הסרטון נבנה בקוד, והמוזיקה והאפקטים מתוזמנים לרגעים המדויקים של התנועה.</p>
     </div>
     <div class="step">
       <div class="n" aria-hidden="true">4</div>
-      <h3 data-he="מלטשים ומקבלים" data-en="Polish and delivery">מלטשים ומקבלים</h3>
-      <p data-he="סבב התיקונים שלכם, ואז קבצי וידאו מוכנים בכל הפורמטים שבחרתם. אספקה עד 10 ימי עסקים." data-en="Your revision round, then finished video files in every format you chose. Delivery within 10 business days.">סבב התיקונים שלכם, ואז קבצי וידאו מוכנים בכל הפורמטים שבחרתם. אספקה עד 10 ימי עסקים.</p>
+      <h3 data-he="צופים, ואז מחליטים" data-en="Watch, then decide">צופים, ואז מחליטים</h3>
+      <p data-he="אתם מקבלים את הסרטון המוגמר לצפייה עם סימן מים, ומבקשים תיקונים. אישרתם? משלמים ומקבלים את הקבצים הנקיים. עד 10 ימי עסקים." data-en="You get the finished film to watch, watermarked, and ask for changes. Once you approve it, you pay and receive the clean files. Up to 10 business days.">אתם מקבלים את הסרטון המוגמר לצפייה עם סימן מים, ומבקשים תיקונים. אישרתם? משלמים ומקבלים את הקבצים הנקיים. עד 10 ימי עסקים.</p>
     </div>
   </div>
 </section>
@@ -357,23 +364,23 @@
 <section id="craft" aria-labelledby="crafth">
   <div class="sechead rv">
     <div class="num" aria-hidden="true">04 — CRAFT</div>
-    <h2 id="crafth" data-he="בלי תבניות. בלי מלאי. בלי קיצורי דרך." data-en="No templates. No stock. No shortcuts.">בלי תבניות. בלי מלאי. בלי קיצורי דרך.</h2>
+    <h2 id="crafth" data-he="מה נותנת בנייה בקוד." data-en="What building in code gives you.">מה נותנת בנייה בקוד.</h2>
   </div>
   <div class="pillars rv">
     <div class="pillar">
-      <div class="n" aria-hidden="true">100%</div>
-      <h3 data-he="נבנה בקוד" data-en="Built in code">נבנה בקוד</h3>
-      <p data-he="כל פריים מחושב במתמטיקה — אותה טכנולוגיה שמאחורי סרטוני ההשקה של חברות הייטק. שום דבר לא מצולם, שום דבר לא תבנית, שום דבר לא מבנק תמונות." data-en="Every frame is computed mathematically — the same technology behind high-tech product launches. Nothing is filmed, nothing templated, nothing from stock.">כל פריים מחושב במתמטיקה — אותה טכנולוגיה שמאחורי סרטוני ההשקה של חברות הייטק. שום דבר לא מצולם, שום דבר לא תבנית, שום דבר לא מבנק תמונות.</p>
+      <div class="n" aria-hidden="true">A</div>
+      <h3 data-he="קל לשנות" data-en="Easy to change">קל לשנות</h3>
+      <p data-he="השם, הצבעים והטקסט הם שורות בקוד. אפשר להחליף מבצע, מחיר או מוצר ולייצא מחדש, בלי יום צילום נוסף." data-en="Your name, colours and text are lines of code. An offer, a price or a product can be swapped and exported again, with no extra shooting day.">השם, הצבעים והטקסט הם שורות בקוד. אפשר להחליף מבצע, מחיר או מוצר ולייצא מחדש, בלי יום צילום נוסף.</p>
     </div>
     <div class="pillar">
-      <div class="n" aria-hidden="true">120fps</div>
-      <h3 data-he="טשטוש תנועה אמיתי" data-en="True motion blur">טשטוש תנועה אמיתי</h3>
-      <p data-he="מרונדר ב-120 פריימים לשנייה ומאוחד חזרה בדגימה זמנית קולנועית — התנועה מרגישה כמו סרט, לא כמו הקלטת מסך." data-en="Rendered at 120 frames per second and blended down with cinema-grade temporal sampling — motion feels like film, not like a screen recording.">מרונדר ב-120 פריימים לשנייה ומאוחד חזרה בדגימה זמנית קולנועית — התנועה מרגישה כמו סרט, לא כמו הקלטת מסך.</p>
+      <div class="n" aria-hidden="true">B</div>
+      <h3 data-he="תנועה חלקה" data-en="Smooth motion">תנועה חלקה</h3>
+      <p data-he="כל סרטון מחושב ב-120 פריימים לשנייה וממוזג ל-30, ולכן גם תנועה מהירה נראית רכה." data-en="Every film is computed at 120 frames per second and blended down to 30, so even fast moves look soft.">כל סרטון מחושב ב-120 פריימים לשנייה וממוזג ל-30, ולכן גם תנועה מהירה נראית רכה.</p>
     </div>
     <div class="pillar">
-      <div class="n" aria-hidden="true">0</div>
-      <h3 data-he="נכסי ספרייה" data-en="Licensed assets">נכסי ספרייה</h3>
-      <p data-he="המוזיקה והסאונד מסונתזים צליל-צליל לסרטון שלכם בלבד. בלי ספריות, בלי תמלוגים, בלי סיכון לזכויות יוצרים — לעולם. שלכם לשימוש בכל מקום, לנצח." data-en="Music and sound are synthesized note-by-note for your film alone. No libraries, no royalties, no copyright risk — ever. Yours to use anywhere, forever.">המוזיקה והסאונד מסונתזים צליל-צליל לסרטון שלכם בלבד. בלי ספריות, בלי תמלוגים, בלי סיכון לזכויות יוצרים — לעולם. שלכם לשימוש בכל מקום, לנצח.</p>
+      <div class="n" aria-hidden="true">C</div>
+      <h3 data-he="כל פורמט מאותו סרטון" data-en="Every format from one film">כל פורמט מאותו סרטון</h3>
+      <p data-he="רוחב לאתר, אנכי לסטורי ולרילס, מרובע לפיד. כל גרסה מסודרת מחדש, כך שהטקסט נשאר קריא. כלול החל ממסלול ״סרטון + רשתות״." data-en="Wide for your site, vertical for stories and reels, square for the feed. Each version is laid out again so the text stays readable. Included from the Film + Social plan.">רוחב לאתר, אנכי לסטורי ולרילס, מרובע לפיד. כל גרסה מסודרת מחדש, כך שהטקסט נשאר קריא. כלול החל ממסלול ״סרטון + רשתות״.</p>
     </div>
   </div>
 </section>
@@ -386,11 +393,11 @@
   <div class="faq rv">
     <div class="qa">
       <h3 data-he="מה אם לא יצא לי מה שדמיינתי?" data-en="What if it's not what I imagined?">מה אם לא יצא לי מה שדמיינתי?</h3>
-      <p data-he="לכן בנוי התהליך: שלב 2 נותן לכם <b>תמונת סגנון לאישור עוד לפני ששילמתם שקל</b>. אחרי יצירה יש סבבי תיקונים מלאים לפי המדרגה. אנחנו לא מסיימים עד שהסרטון מרגיש לכם נכון." data-en="That's what the process is for: step 2 gives you <b>a style frame to approve before you pay a single shekel</b>. After production you get full revision rounds per your tier. We're not done until the film feels right.">לכן בנוי התהליך: שלב 2 נותן לכם <b>תמונת סגנון לאישור עוד לפני ששילמתם שקל</b>. אחרי יצירה יש סבבי תיקונים מלאים לפי המדרגה. אנחנו לא מסיימים עד שהסרטון מרגיש לכם נכון.</p>
+      <p data-he="אתם מאשרים תמונת סגנון לפני שמתחילים, וצופים <b>בסרטון המוגמר לפני שמשלמים</b>. יש סבבי תיקונים לפי המסלול. אם בסוף הסרטון לא מתאים לכם, לא משלמים." data-en="You approve a style frame before we start, and you watch <b>the finished film before you pay</b>. Revision rounds depend on the plan. If the film still is not right for you, you do not pay.">אתם מאשרים תמונת סגנון לפני שמתחילים, וצופים <b>בסרטון המוגמר לפני שמשלמים</b>. יש סבבי תיקונים לפי המסלול. אם בסוף הסרטון לא מתאים לכם, לא משלמים.</p>
     </div>
     <div class="qa">
       <h3 data-he="מי הבעלים על הסרטון?" data-en="Who owns the film?">מי הבעלים על הסרטון?</h3>
-      <p data-he="אתם. זכויות שימוש מלאות ובלעדיות, לצמיתות, בכל פלטפורמה — כולל פרסום ממומן. בלי תנאים קטנים." data-en="You do. Full, exclusive usage rights, forever, on every platform — including paid advertising. No fine print.">אתם. זכויות שימוש מלאות ובלעדיות, לצמיתות, בכל פלטפורמה — כולל פרסום ממומן. בלי תנאים קטנים.</p>
+      <p data-he="הסרטון שלכם לשימוש קבוע בכל פלטפורמה, כולל פרסום ממומן. המוזיקה והאפקטים מגיעים ברישיון מסחרי שאינו בלעדי, ולכן אותו קטע מוזיקה יכול להופיע גם בסרטונים של אחרים." data-en="The film is yours to use permanently on every platform, paid ads included. The music and effects come under a commercial licence that is not exclusive, so the same track can appear in other videos too.">הסרטון שלכם לשימוש קבוע בכל פלטפורמה, כולל פרסום ממומן. המוזיקה והאפקטים מגיעים ברישיון מסחרי שאינו בלעדי, ולכן אותו קטע מוזיקה יכול להופיע גם בסרטונים של אחרים.</p>
     </div>
     <div class="qa">
       <h3 data-he="כמה זמן זה לוקח?" data-en="How long does it take?">כמה זמן זה לוקח?</h3>
@@ -398,29 +405,33 @@
     </div>
     <div class="qa">
       <h3 data-he="למה זה זול כל כך ביחס לסטודיו רגיל?" data-en="Why is it so much cheaper than a regular studio?">למה זה זול כל כך ביחס לסטודיו רגיל?</h3>
-      <p data-he="כי אין יום צילום, צוות, נסיעות או ציוד — הסרטון נבנה בקוד. וגם: אלה <b>מחירי השקה ללקוחות הראשונים</b>, והם יעלו. מי שסוגר עכשיו נועל את המחיר." data-en="Because there's no shooting day, crew, travel or gear — the film is built in code. And also: these are <b>launch prices for our first clients</b>, and they will rise. Booking now locks the price.">כי אין יום צילום, צוות, נסיעות או ציוד — הסרטון נבנה בקוד. וגם: אלה <b>מחירי השקה ללקוחות הראשונים</b>, והם יעלו. מי שסוגר עכשיו נועל את המחיר.</p>
+      <p data-he="כי אין יום צילום, צוות או ציוד, ואנחנו סטודיו קטן בתחילת הדרך. אלה <b>מחירי השקה ללקוחות הראשונים</b>, והם יעלו בהמשך." data-en="There is no shooting day, crew or gear, and we are a small studio just starting out. These are <b>launch prices for our first clients</b>, and they will go up later.">כי אין יום צילום, צוות או ציוד, ואנחנו סטודיו קטן בתחילת הדרך. אלה <b>מחירי השקה ללקוחות הראשונים</b>, והם יעלו בהמשך.</p>
     </div>
     <div class="qa">
       <h3 data-he="המוזיקה חוקית לשימוש מסחרי?" data-en="Is the music legal for commercial use?">המוזיקה חוקית לשימוש מסחרי?</h3>
-      <p data-he="הפסקול מולחן ומעוצב במיוחד לסרטון שלכם ממוזיקה ואפקטים ברישיון מסחרי מלא. אין בעיות זכויות באינסטגרם, יוטיוב או טיקטוק, ואין תמלוגים לאף אחד." data-en="The score is composed and designed specifically for your film from fully commercially-licensed music and effects. No copyright issues on Instagram, YouTube or TikTok, and no royalties to anyone.">הפסקול מולחן ומעוצב במיוחד לסרטון שלכם ממוזיקה ואפקטים ברישיון מסחרי מלא. אין בעיות זכויות באינסטגרם, יוטיוב או טיקטוק, ואין תמלוגים לאף אחד.</p>
+      <p data-he="כן. המוזיקה והאפקטים מגיעים מספריות שהרישיון שלהן מתיר שימוש מסחרי ופרסום ברשת, בלי תמלוגים. אם פלטפורמה מסמנת קטע מוזיקה אוטומטית, נשלח לכם את פרטי הרישיון." data-en="Yes. The music and effects come from libraries whose licence allows commercial use and online advertising, with no royalties. If a platform flags a track automatically, we send you the licence details.">כן. המוזיקה והאפקטים מגיעים מספריות שהרישיון שלהן מתיר שימוש מסחרי ופרסום ברשת, בלי תמלוגים. אם פלטפורמה מסמנת קטע מוזיקה אוטומטית, נשלח לכם את פרטי הרישיון.</p>
+    </div>
+    <div class="qa">
+      <h3 data-he="מי עומד מאחורי הסטודיו?" data-en="Who is behind the studio?">מי עומד מאחורי הסטודיו?</h3>
+      <p data-he="סטודיו קטן ועצמאי מישראל, בתחילת הדרך. לכן העבודות כאן הן הדגמות, המחירים הם מחירי השקה, ואתם צופים בסרטון המוגמר לפני שמשלמים." data-en="A small independent studio from Israel, just starting out. That is why the films here are demos, the prices are launch prices, and you watch the finished film before you pay.">סטודיו קטן ועצמאי מישראל, בתחילת הדרך. לכן העבודות כאן הן הדגמות, המחירים הם מחירי השקה, ואתם צופים בסרטון המוגמר לפני שמשלמים.</p>
     </div>
     <div class="qa">
       <h3 data-he="מה צריך ממני כדי להתחיל?" data-en="What do you need from me to start?">מה צריך ממני כדי להתחיל?</h3>
-      <p data-he="שלושה משפטים על העסק במייל — מה אתם עושים, למי, ומה הכי חשוב שיצא. אם יש לוגו או צבעי מותג — מצרפים. אנחנו מכאן." data-en="Three sentences about the business by email — what you do, for whom, and what matters most. Logo or brand colors if you have them. We take it from there.">שלושה משפטים על העסק במייל — מה אתם עושים, למי, ומה הכי חשוב שיצא. אם יש לוגו או צבעי מותג — מצרפים. אנחנו מכאן.</p>
+      <p data-he="שלושה משפטים במייל: מה אתם עושים, למי, ומה הכי חשוב שיראו. אם יש לוגו או צבעי מותג, מצרפים." data-en="Three sentences by email: what you do, for whom, and what matters most. Attach a logo or brand colours if you have them.">שלושה משפטים במייל: מה אתם עושים, למי, ומה הכי חשוב שיראו. אם יש לוגו או צבעי מותג, מצרפים.</p>
     </div>
   </div>
 </section>
 
 <section id="contact" class="contact" aria-labelledby="contacth">
   <h2 id="contacth" class="rv" data-he="העסק שלכם<br><span class='amber'>הבא בתור.</span>" data-en="Your business<br><span class='amber'>is next.</span>">העסק שלכם<br><span class="amber">הבא בתור.</span></h2>
-  <p class="rv" data-he="כתבו לנו שלושה משפטים על העסק — ותוך יומיים-שלושה תקבלו הצעת כיוון ותמונת סגנון, בלי עלות ובלי התחייבות. מתאים? מתחילים." data-en="Write us three sentences about your business — and within two-three days you'll get a direction concept and a style frame, free, no commitment. Like it? we start.">כתבו לנו שלושה משפטים על העסק — ותוך יומיים-שלושה תקבלו הצעת כיוון ותמונת סגנון, בלי עלות ובלי התחייבות. מתאים? מתחילים.</p>
+  <p class="rv" data-he="כתבו לנו שלושה משפטים על העסק. תוך יומיים-שלושה תקבלו רעיון ותמונת סגנון, בלי תשלום." data-en="Write us three sentences about your business. Within two to three days you get an idea and a style frame, at no charge.">כתבו לנו שלושה משפטים על העסק. תוך יומיים-שלושה תקבלו רעיון ותמונת סגנון, בלי תשלום.</p>
   <button class="btn btn-solid cta-big rv" data-contact data-he="שלחו לנו מייל ←" data-en="Email us →">שלחו לנו מייל ←</button>
 </section>
 </main>
 
 <footer>
   <div class="fmark">Framecraft Studio</div>
-  <div class="fnote" data-he="כל פריים באתר הזה נוצר בקוד — כולל הסרטונים, הפסקולים, וטשטוש התנועה." data-en="Every frame on this site was generated in code — the films, the scores, the motion blur.">כל פריים באתר הזה נוצר בקוד — כולל הסרטונים, הפסקולים, וטשטוש התנועה.</div>
+  <div class="fnote" data-he="כל פריים בסרטונים כאן נוצר בקוד." data-en="Every frame in these films was generated in code.">כל פריים בסרטונים כאן נוצר בקוד.</div>
   <a class="a11y" href="accessibility.html" data-he="הצהרת נגישות" data-en="Accessibility statement">הצהרת נגישות</a>
 </footer>
 
@@ -429,7 +440,7 @@
   <div class="card">
     <button class="x" id="chooserX" aria-label="close">×</button>
     <h3 id="chooserh" data-he="איך נוח לכם לשלוח?" data-en="How would you like to send it?">איך נוח לכם לשלוח?</h3>
-    <p class="hint" data-he="המייל נפתח עם טופס קצר מוכן מראש — רק למלא 4 שורות על העסק." data-en="The email opens with a short pre-filled form — just fill in 4 lines about your business.">המייל נפתח עם טופס קצר מוכן מראש — רק למלא 4 שורות על העסק.</p>
+    <p class="hint" data-he="המייל נפתח עם טופס קצר מוכן מראש. נשאר למלא 4 שורות על העסק." data-en="The email opens with a short pre-filled form. Fill in 4 lines about your business.">המייל נפתח עם טופס קצר מוכן מראש. נשאר למלא 4 שורות על העסק.</p>
     <div class="opts">
       <a class="opt" id="optGmail" href="#" target="_blank" rel="noopener">
         <span class="ic glyph" aria-hidden="true">G</span>
@@ -471,8 +482,8 @@
     html.lang = l;
     html.dir = l === "he" ? "rtl" : "ltr";
     document.title = l === "he"
-      ? "Framecraft Studio — סרטון תדמית קולנועי לעסק שלך, החל מ-₪490"
-      : "Framecraft Studio — cinema-grade videos for real businesses, from ₪490";
+      ? "Framecraft Studio | סרטון אנימציה לעסק שלכם, החל מ-₪490"
+      : "Framecraft Studio | animated videos for your business, from ₪490";
     document.getElementById("langbtn").textContent = l === "he" ? "EN" : "עב";
     if (save) try { localStorage.setItem("fc-lang", l); } catch (e) {}
   }
@@ -492,7 +503,7 @@
   var lastFocus = null;
 
   function composeUrls(tier) {
-    var su = "סרטון תדמית לעסק שלי";
+    var su = "סרטון אנימציה לעסק שלי";
     var body = "העסק שלי:\nמה אנחנו עושים:\nמה הכי חשוב לי שיצא בסרטון:\nמדרגה שמעניינת אותי: " + (tier ? tier : "");
     var q = function (s) { return encodeURIComponent(s); };
     return {
@@ -558,11 +569,11 @@
 
   // reduced motion: pause the hero background video entirely
   if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-    var bg = document.querySelector(".hero video.bg");
+    var bg = document.querySelector(".hero video");
     if (bg) { bg.removeAttribute("autoplay"); bg.pause(); }
   }
 
-  // casual-copy deterrent only — the watermark is the real protection
+  // casual-copy deterrent only
   document.querySelectorAll("video").forEach(function (v) {
     v.addEventListener("dragstart", function (e) { e.preventDefault(); });
   });
